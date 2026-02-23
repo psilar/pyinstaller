@@ -8,7 +8,7 @@
 # http://www.voidspace.org.uk/python/pycrypto-2.6.1/
 pycrypto  # Required for crypto feature - encrypting bytecode.
 
-Django<1.8.11 # PyInstaller doesn't yet work with Django 1.9
+Django<6.0.3 # PyInstaller doesn't yet work with Django 1.9
 babel>2.0  # Required by sphinx. Version 2.0 doesn't work on Windows.
 boto
 boto3
@@ -23,7 +23,7 @@ sphinx
 pyzmq
 zope.interface  # Required for test_namespace_package
 # numpy 1.11 is broken and does not compile on AppVeyor (Windows)
-numpy==1.10.4
+numpy==1.19.0
 lxml
 keyring
 pycparser
